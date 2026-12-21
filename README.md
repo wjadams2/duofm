@@ -2,7 +2,7 @@
 
 A music player for the **Commodore Callback 8020**. It plays your music two
 songs at a time with DuoPlay, and comes with C64 and Amiga themes and
-visualizers. Everything works with the D-pad.
+visualizers. There is also an FM Radio function as well.  Everything works with the D-pad.
 
 **[Download the latest release](https://github.com/wjadams2/duofm/releases/latest)**
 (the `.aarch64.rpm` file)
