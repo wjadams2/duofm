@@ -1,8 +1,11 @@
 # DuoFM
 
 A music player for the **Commodore Callback 8020**. It plays your music two
-songs at a time with DuoPlay, and comes with C64 and Amiga themes and
-visualizers. There is also an FM Radio function as well.  Everything works with the D-pad.
+songs at a time with DuoPlay, or as playlists with shuffle and repeat. It
+plays the phone's FM radio with nine presets, and comes with C64, Amiga,
+PET and VIC-20 themes and visualizers. It can also stream to a
+Commodore 64 Ultimate over Wi-Fi (experimental), with the visuals on the
+C64's screen. Everything works with the D-pad.
 
 **[Download the latest release](https://github.com/wjadams2/duofm/releases/latest)**
 (the `.aarch64.rpm` file)
@@ -26,7 +29,8 @@ there's one, it downloads it to `Downloads`. Install it as in step 3.
 ## Adding music
 
 Copy your music onto the SD card, in any folders you like. FLAC, MP3, Ogg,
-Opus, AAC/M4A, WAV, AIFF and APE all play.
+Opus, AAC/M4A, WAV, AIFF and APE all play. Playlists (`.m3u` and `.m3u8`)
+in those folders show up under Library → Playlists.
 
 ## Help
 
@@ -37,3 +41,4 @@ duofmsupport@gmail.com.
 
 Free to download, use and share unmodified. See [LICENSE](LICENSE).
 © 2026 Whiskey Alpha Productions.
+
