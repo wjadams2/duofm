@@ -7,6 +7,17 @@ PET and VIC-20 themes and visualizers. It can also stream to a
 Commodore 64 Ultimate over Wi-Fi (experimental), with the visuals on the
 C64's screen. Everything works with the D-pad.
 
+<table>
+  <tr>
+    <td align="center"><img src="screenshots/c64.png" width="280" alt="DuoFM's player in the C64 theme"><br>C64 · BARS</td>
+    <td align="center"><img src="screenshots/amiga.png" width="280" alt="DuoFM's player in the Amiga theme"><br>Amiga · COPPER</td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshots/pet.png" width="280" alt="DuoFM's player in the PET theme"><br>PET · SCOPE</td>
+    <td align="center"><img src="screenshots/vic20.png" width="280" alt="DuoFM's player in the VIC-20 theme"><br>VIC-20 · VOICES</td>
+  </tr>
+</table>
+
 **[Download the latest release](https://github.com/wjadams2/duofm/releases/latest)**
 (the `.aarch64.rpm` file)
 
@@ -41,4 +52,3 @@ duofmsupport@gmail.com.
 
 Free to download, use and share unmodified. See [LICENSE](LICENSE).
 © 2026 Whiskey Alpha Productions.
-
