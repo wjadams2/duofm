@@ -1,7 +1,8 @@
 # DuoFM
 
 A music player for the **Commodore Callback 8020**. It plays your music two
-songs at a time with DuoPlay, or as playlists with shuffle and repeat. It
+songs at a time with DuoPlay, or as playlists with shuffle and repeat, and
+plays podcasts and audiobooks (with chapters) from where you left off. It
 plays the phone's FM radio with nine presets, and comes with C64, Amiga,
 PET and VIC-20 themes and visualizers. It can also stream to a
 Commodore 64 Ultimate over Wi-Fi (experimental), with the visuals on the
@@ -40,8 +41,11 @@ there's one, it downloads it to `Downloads`. Install it as in step 3.
 ## Adding music
 
 Copy your music onto the SD card, in any folders you like. FLAC, MP3, Ogg,
-Opus, AAC/M4A, WAV, AIFF and APE all play. Playlists (`.m3u` and `.m3u8`)
-in those folders show up under Library → Playlists.
+Opus, AAC/M4A/M4B, WAV, AIFF and APE all play. Playlists (`.m3u` and `.m3u8`)
+in those folders show up under Library → Playlists. Put podcasts in a
+folder named `Podcasts` and audiobooks in one named `Audiobooks` (or tag
+them with the genre Podcast or Audiobook): they get their own lists under
+Library.
 
 ## Help
 
